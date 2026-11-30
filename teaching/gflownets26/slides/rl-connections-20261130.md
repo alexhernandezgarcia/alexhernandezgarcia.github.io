@@ -137,7 +137,7 @@ However, if the Markov decision process is not a tree and states may be reached 
 
 ## Entropy-regularised RL
 
-The optimal policy of classic RL aims to maximise the expected sum of (discounted) rewards:
+The optimal policy of .h1[classic RL] aims to maximise the expected sum of (discounted) rewards:
 
 $$\pi_{RL}^{\star} = \arg \max_{\pi} \mathbb{E}_{\tau} \left[ \sum_{t=0}^T \gamma^t r(s_{t+1}, s_t) \right]$$
 
