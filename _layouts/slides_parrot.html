@@ -389,6 +389,18 @@
 {{ page.content }}
 
 	</textarea>
+
+  <script type="text/javascript">
+  // Protect underscores in math from remark's markdown parser
+  (function () {
+    var el = document.getElementById('source');
+    el.textContent = el.textContent.replace(
+      /(\$\$[\s\S]*?\$\$|\$[^$\n]*\$)/g,
+      function (m) { return m.replace(/(?<!\\)_/g, '\\_'); }
+    );
+  })();
+	</script>
+
   <!-- <script src="remark-latest.min.js"></script> -->
   <!-- <script src="https://gnab.github.io/remark/downloads/remark-latest.min.js"></script> -->
   <!-- <script src="../assets/js/remark-20250226.min.js"></script> -->
