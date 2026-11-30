@@ -1183,7 +1183,7 @@ For the Tetris problem, a meaningful decomposition of the samples is .highlight1
 
 .right-column[
 <br><br>
-.conclusion[The decomposition of the sampling process into meaningful steps yields patterns that may be correlated with the reward function and facilitates learning complex distributions.]
+.conclusion-float[The decomposition of the sampling process into meaningful steps yields patterns that may be correlated with the reward function and facilitates learning complex distributions.]
 ]
 
 ---
@@ -1210,7 +1210,7 @@ At each step of the .highlight1[trajectory $\tau=(s_0\rightarrow s_1 \rightarrow
 --
 
 .right-column[
-.conclusion[These ideas and terminology is reminiscent of reinforcement learning (RL).]
+.conclusion-float[These ideas and terminology is reminiscent of reinforcement learning (RL).]
 ]
 
 ---
