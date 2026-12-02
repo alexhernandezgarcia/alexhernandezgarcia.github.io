@@ -2285,7 +2285,7 @@ Tianyu Zhang<br>
 Nikita Saxena<br>
 Moksh Jain<br>
 Cheng-Hao Liu<br>
-Kolya Malkin<br>
+Esmeralda Whitammer<br>
 Tristan Deleu<br>
 Salem Lahlou<br>
 Alvaro Carbonero<br>

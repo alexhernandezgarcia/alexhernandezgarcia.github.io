@@ -35,7 +35,7 @@ Slides: [alexhernandezgarcia.github.io/slides/mifpp-sep23](https://alexhernandez
 ]
 
 .right-column[
-* Kolya Malkin
+* Esmeralda Whitammer
 * Salem Lahlou
 * Alexandra Volokhova
 * Emmanuel Bengio

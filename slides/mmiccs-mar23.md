@@ -31,7 +31,7 @@ Slides: [alexhernandezgarcia.github.io/slides/mmiccs-mar23](https://alexhernande
 * Yoshua Bengio (Mila, UdeM)
 * Moksh Jain (Mila)
 * Emmanuel Bengio (Mila)
-* Kolya Malkin (Mila)
+* Esmeralda Whitammer (Mila)
 * ...
 
 ]

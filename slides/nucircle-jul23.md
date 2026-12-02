@@ -41,7 +41,7 @@ Slides: [alexhernandezgarcia.github.io/slides/{{ name }}](https://alexhernandezg
 * Alexandra Volokhoval (Mila)
 * Moksh Jain (Mila)
 * Emmanuel Bengio (Mila)
-* Kolya Malkin (Mila)
+* Esmeralda Whitammer (Mila)
 * ...
 ]
 

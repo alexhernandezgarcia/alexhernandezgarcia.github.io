@@ -45,7 +45,7 @@ The goal is that at the end of the session:
 ## Literature
 
 .references[
-Salem Lahlou, Tristan Deleu, Pablo Lemos, Dinghuai Zhang, Alexandra Volokhova, Alex Hernández-García, Léna Néhale Ezzine, Yoshua Bengio, Nikolay Malkin. [A theory of continuous generative flow networks](https://arxiv.org/abs/2301.12594). ICML, 2023.
+Salem Lahlou, Tristan Deleu, Pablo Lemos, Dinghuai Zhang, Alexandra Volokhova, Alex Hernández-García, Léna Néhale Ezzine, Yoshua Bengio, Esmeralda Whitammer. [A theory of continuous generative flow networks](https://arxiv.org/abs/2301.12594). ICML, 2023.
 ]
 
 .center[![:scale 90%](../../../assets/images/teaching/gflownets/continuous/paper.png)]

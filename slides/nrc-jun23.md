@@ -35,7 +35,7 @@ Slides: [alexhernandezgarcia.github.io/slides/nrc-jun23](https://alexhernandezga
 ]
 
 .right-column[
-* Kolya Malkin
+* Esmeralda Whitammer
 * Salem Lahlou
 * Alexandra Volokhova
 * Emmanuel Bengio

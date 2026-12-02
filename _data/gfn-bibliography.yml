@@ -16,7 +16,7 @@
 
 - title: "Trajectory balance: Improved credit assignment in GFlowNets"
   authors:
-    - Nikolay Malkin
+    - Esmeralda Whitammer
     - Moksh Jain
     - Emmanuel Bengio
     - Chen Sun
@@ -58,7 +58,7 @@
     - Andrei Nica
     - Tom Bosc
     - Yoshua Bengio
-    - Nikolay Malkin
+    - Esmeralda Whitammer
   year: 2023
   journal: International Conference on Machine Learning (ICML)
   tags:
@@ -82,7 +82,7 @@
 - title: "Better training of GFlowNets with local credit and incomplete trajectories"
   authors:
     - Ling Pan
-    - Nikolay Malkin
+    - Esmeralda Whitammer
     - Dinghuai Zhang
     - Yoshua Bengio
   year: 2023
@@ -115,7 +115,7 @@
     - Joseph D Viviano
     - Michał Koziarski
     - Moksh Jain
-    - Nikolay Malkin
+    - Esmeralda Whitammer
     - Emmanuel Bengio
     - Rim Assouel
     - Yoshua Bengio
@@ -134,7 +134,7 @@
     - Alex Hernandez-Garcia
     - Stefan Bauer
     - Yoshua Bengio
-    - Nikolay Malkin
+    - Esmeralda Whitammer
   year: 2025
   journal: arXiv:2503.06985
   tags:
@@ -237,7 +237,7 @@
     - Alex Hernandez-Garcia
     - Léna Néhale Ezzine
     - Yoshua Bengio
-    - Nikolay Malkin
+    - Esmeralda Whitammer
   year: 2023
   journal: International Conference on Machine Learning (ICML)
   tags:
@@ -339,7 +339,7 @@
     - Younesse Kaddar
     - Guillaume Lajoie
     - Yoshua Bengio
-    - Nikolay Malkin
+    - Esmeralda Whitammer
   year: 2024
   journal: International Conference on Learning Representations (ICLR)
   tags:
@@ -414,7 +414,7 @@
     - Sarthak Mittal
     - Víctor Elvira
     - Jinkyoo Park
-    - Nikolay Malkin
+    - Esmeralda Whitammer
   year: 2025
   journal: arXiv:2510.11711
   tags:
@@ -452,7 +452,7 @@
 - title: "Better training of GFlowNets with local credit and incomplete trajectories"
   authors:
     - Ling Pan
-    - Nikolay Malkin
+    - Esmeralda Whitammer
     - Dinghuai Zhang
     - Yoshua Bengio
   year: 2023
@@ -488,7 +488,7 @@
     - Joseph D Viviano
     - Michał Koziarski
     - Moksh Jain
-    - Nikolay Malkin
+    - Esmeralda Whitammer
     - Emmanuel Bengio
     - Rim Assouel
     - Yoshua Bengio
@@ -507,7 +507,7 @@
     - Alex Hernandez-Garcia
     - Stefan Bauer
     - Yoshua Bengio
-    - Nikolay Malkin
+    - Esmeralda Whitammer
   year: 2025
   journal: arXiv:2503.06985
   tags:
@@ -610,7 +610,7 @@
     - Alex Hernandez-Garcia
     - Léna Néhale Ezzine
     - Yoshua Bengio
-    - Nikolay Malkin
+    - Esmeralda Whitammer
   year: 2023
   journal: International Conference on Machine Learning (ICML)
   tags:
@@ -710,7 +710,7 @@
     - Younesse Kaddar
     - Guillaume Lajoie
     - Yoshua Bengio
-    - Nikolay Malkin
+    - Esmeralda Whitammer
   year: 2024
   journal: International Conference on Learning Representations (ICLR)
   tags:
@@ -785,7 +785,7 @@
     - Sarthak Mittal
     - Víctor Elvira
     - Jinkyoo Park
-    - Nikolay Malkin
+    - Esmeralda Whitammer
   year: 2025
   journal: arXiv:2510.11711
   tags:
@@ -896,7 +896,7 @@
   authors:
     - Tristan Deleu
     - Padideh Nouri
-    - Nikolay Malkin
+    - Esmeralda Whitammer
     - Doina Precup
     - Yoshua Bengio
   year: 2024

@@ -35,7 +35,7 @@ Slides: [alexhernandezgarcia.github.io/slides/{{ name }}](https://alexhernandezg
 ]
 
 .right-column[
-* Kolya Malkin
+* Esmeralda Whitammer
 * Salem Lahlou
 * Alexandra Volokhova
 * Emmanuel Bengio

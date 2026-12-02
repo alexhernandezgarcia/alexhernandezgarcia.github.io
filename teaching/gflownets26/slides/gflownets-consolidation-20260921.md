@@ -65,7 +65,7 @@ Tristan Deleu. [Generative Flow Networks: Theory and Applications to Structure L
 ## Literature
 
 .references[
-Nikolay Malkin, Moksh Jain, Emmanuel Bengio, Chen Sun, Yoshua Bengio. [Trajectory balance: Improved credit assignment in GFlowNets](https://arxiv.org/abs/2201.13259). NeurIPS, 2022.
+Esmeralda Whitammer, Moksh Jain, Emmanuel Bengio, Chen Sun, Yoshua Bengio. [Trajectory balance: Improved credit assignment in GFlowNets](https://arxiv.org/abs/2201.13259). NeurIPS, 2022.
 ]
 
 .center[![:scale 70%](../../../assets/images/teaching/gflownets/gfn-intro/paper_tb.png)]

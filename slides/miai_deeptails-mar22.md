@@ -26,7 +26,7 @@ class: title, middle
 * **[GFlowNet Foundations](https://arxiv.org/abs/2111.09266)**
     - _Yoshua Bengio, Tristan Deleu, Edward J. Hu, Salem Lahlou, Mo Tiwari, Emmanuel Bengio. 2021._
 * **[Trajectory Balance: Improved Credit Assignment in GFlowNets](https://arxiv.org/abs/2201.13259)**
-    - _Nikolay Malkin, Moksh Jain, Emmanuel Bengio, Chen Sun, Yoshua Bengio. 2022._
+    - _Esmeralda Whitammer, Moksh Jain, Emmanuel Bengio, Chen Sun, Yoshua Bengio. 2022._
 * **[Biological Sequence Design with GFlowNets](https://arxiv.org/abs/2203.04115)**
     - _Moksh Jain, Emmanuel Bengio, Alex Hernandez-Garcia, Jarrid Rector-Brooks, Bonaventure Dossou, Chanakya Ekbote, Jie Fu, Tianyu Zhang, Micheal Kilgour, Dinghuai Zhang, Yelena Simine, Payel Das, and Yoshua Bengio. 2022._
 

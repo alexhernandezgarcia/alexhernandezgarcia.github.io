@@ -32,7 +32,7 @@ Slides: [alexhernandezgarcia.github.io/slides/berlinguettegroup-mar23](https://a
 * Yoshua Bengio (Mila, UdeM)
 * Moksh Jain (Mila)
 * Emmanuel Bengio (Mila)
-* Kolya Malkin (Mila)
+* Esmeralda Whitammer (Mila)
 * Nikita Saxena (Mila)
 * Alexandre Duval (Mila)
 * David Rolnick (Mila, McGill)

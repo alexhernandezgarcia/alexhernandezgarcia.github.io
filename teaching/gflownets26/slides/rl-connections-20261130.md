@@ -198,7 +198,7 @@ Deleu et al. (2024) generalised the connection between MaxEnt RL and GFlowNets t
 
 .center[![:scale 80%](../../../assets/images/teaching/gflownets/rl/maxentrl_vs_gfns.png)]
 
-.references[Tristan Deleu, Padideh Nouri, Nikolay Malkin, Doina Precup, Yoshua Bengio. [Discrete probabilistic inference as control in multi-path environments](https://arxiv.org/abs/2402.10309). UAI, 2024.]
+.references[Tristan Deleu, Padideh Nouri, Esmeralda Whitammer, Doina Precup, Yoshua Bengio. [Discrete probabilistic inference as control in multi-path environments](https://arxiv.org/abs/2402.10309). UAI, 2024.]
 
 ---
 
