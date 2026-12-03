@@ -891,6 +891,8 @@
     - tag: paper
       link: https://arxiv.org/abs/2310.12934
     - tag: theory
+  notes:
+    - Establishes the connection between GFlowNets and entropy-regularised RL for non-tree MDPs
 
 - title: "Discrete probabilistic inference as control in multi-path environments"
   authors:
@@ -905,6 +907,8 @@
     - tag: paper
       link: https://arxiv.org/abs/2402.10309
     - tag: theory
+  notes:
+    - Generalises the connection between GFlowNets and entropy-regularised RL
 
 - title: "Bayesian structure learning with generative flow networks"
   authors:
