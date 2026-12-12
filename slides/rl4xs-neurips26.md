@@ -6,7 +6,7 @@ title: "GFlowNets to generate materials and molecules with desirable properties 
 name: rl4xs-neurips26
 class: title, middle, hide-slide-number
 
-##  GFlowNets to generate materials and molecules with desirable properties and constraints 
+##  GFlowNets to generate materials and molecules with desirable properties and constraints
 
 Alex Hernández-García (he/il/él)
 
@@ -164,7 +164,7 @@ count: false
 
 WHO's latest annual review identified 27 antibiotics in clinical development that address WHO bacterial priority pathogens, of which .highlight1[only 6 were classified as innovative].
 
-"The recently approved antibacterial agents are .highlight1[insufficient to tackle the challenge] of increasing emergence and spread of antimicrobial resistance". .cite[World Health Organisation (WHO), 2021]   
+"The recently approved antibacterial agents are .highlight1[insufficient to tackle the challenge] of increasing emergence and spread of antimicrobial resistance". .cite[World Health Organisation (WHO), 2021]
 ]
 
 .full-width[
@@ -239,7 +239,7 @@ class: title, middle
 .left-column-33[
 <br>
 The traditional scientific discovery cycle is:
-* .highlight1[time-consuming], 
+* .highlight1[time-consuming],
 * .highlight1[financially and computationally expensive], and
 * typically .highlight1[limited to a fraction of the candidate space].
 ]
@@ -688,7 +688,7 @@ class: title, middle
 .context[Many existing approaches treat scientific discovery as an _optimisation_ problem.]
 
 <br>
-Given a reward or objective function $R(x) \geq 0$, GFlowNet can be seen a generative model trained to sample objects $x \in \cal X$ according to .highlight1[a sampling policy $p(x)$ proportional to the reward $R(x)$]: 
+Given a reward or objective function $R(x) \geq 0$, GFlowNet can be seen a generative model trained to sample objects $x \in \cal X$ according to .highlight1[a sampling policy $p(x)$ proportional to the reward $R(x)$]:
 
 --
 
@@ -752,7 +752,7 @@ count: false
 .context[Many existing approaches treat scientific discovery as an _optimisation_ problem.]
 
 <br>
-Given a reward or objective function $R(x) \geq 0$, GFlowNet can be seen a generative model trained to sample objects $x \in \cal X$ according to .highlight1[a sampling policy $p(x)$ proportional to the reward $R(x)$]: 
+Given a reward or objective function $R(x) \geq 0$, GFlowNet can be seen a generative model trained to sample objects $x \in \cal X$ according to .highlight1[a sampling policy $p(x)$ proportional to the reward $R(x)$]:
 
 .left-column[
 $$p(x) = \frac{R(x)}{Z} \propto R(x)$$
@@ -777,7 +777,7 @@ count: false
 .context[Many existing approaches treat scientific discovery as an _optimisation_ problem.]
 
 <br>
-Given a reward or objective function $R(x) \geq 0$, GFlowNet can be seen a generative model trained to sample objects $x \in \cal X$ according to .highlight1[a sampling policy $p(x)$ proportional to the reward $R(x)$]: 
+Given a reward or objective function $R(x) \geq 0$, GFlowNet can be seen a generative model trained to sample objects $x \in \cal X$ according to .highlight1[a sampling policy $p(x)$ proportional to the reward $R(x)$]:
 
 .left-column[
 $$p(x) = \frac{R(x)}{Z} \propto R(x)$$
@@ -1248,7 +1248,7 @@ $$\sum\_{s \in \text{Parents}(s')} F\_\theta(s \rightarrow s') = \sum\_{s'' \in 
 ]
 
 .references[
-- Bengio et al. [Flow network based generative models for non-iterative diverse candidate generation](https://arxiv.org/abs/2106.04399), NeurIPS, 2021. 
+- Bengio et al. [Flow network based generative models for non-iterative diverse candidate generation](https://arxiv.org/abs/2106.04399), NeurIPS, 2021.
 - Deleu. [Generative flow networks: Theory and applications to structure learning](https://arxiv.org/abs/2501.05498), PhD thesis, 2025.
 ]
 
@@ -1297,7 +1297,7 @@ $$F(s) P_{F_{\theta}}(s' | s) = F(s') P_{B_{\theta}}(s | s')$$
 ]
 
 .references[
-- Bengio et al. [GFlowNet Foundations](https://jmlr.org/papers/v24/22-0364.html), JMLR, 2023. 
+- Bengio et al. [GFlowNet Foundations](https://jmlr.org/papers/v24/22-0364.html), JMLR, 2023.
 - Deleu. [Generative flow networks: Theory and applications to structure learning](https://arxiv.org/abs/2501.05498), PhD thesis, 2025.
 ]
 
@@ -1324,7 +1324,7 @@ $$Z \prod_{t=0}^{T} P_{F_{\theta}}(s_{t+1} | s_t) = F_{\perp}(s_T) \prod_{t=1}^{
 ]
 
 .references[
-- Whitammer et al. [Trajectory balance: Improved credit assignment in GFlowNets](https://arxiv.org/abs/2201.13259), NeurIPS, 2022. 
+- Whitammer et al. [Trajectory balance: Improved credit assignment in GFlowNets](https://arxiv.org/abs/2201.13259), NeurIPS, 2022.
 - Deleu. [Generative flow networks: Theory and applications to structure learning](https://arxiv.org/abs/2501.05498), PhD thesis, 2025.
 ]
 
@@ -1371,7 +1371,7 @@ Jain et al. [Multi-Objective GFlowNets](https://arxiv.org/abs/2210.12765), ICML,
 ##  GFlowNets extensions and resources
 ### Continuous GFlowNets
 
-Generalisation of the theory and implementation of GFlowNets to encompass both discrete and continuous or hybrid state spaces. 
+Generalisation of the theory and implementation of GFlowNets to encompass both discrete and continuous or hybrid state spaces.
 
 .center[![:scale 40%](../assets/images/slides/gflownet/cube2d/allvalid.gif)]
 
@@ -1438,7 +1438,7 @@ Open sourced GFlowNet package, together with Mila collaborators: Nikita Saxena, 
 Research articles supported by this GFlowNet package:
 
 .smaller[
-* Lahlou et al. [A Theory of Continuous Generative Flow Networks](https://arxiv.org/abs/2301.12594), ICML, 2023. 
+* Lahlou et al. [A Theory of Continuous Generative Flow Networks](https://arxiv.org/abs/2301.12594), ICML, 2023.
 * Hernandez-Garcia, Saxena et al. [Multi-fidelity active learning with GFlowNets](https://arxiv.org/abs/2306.11715). RealML, NeurIPS 2023.
 * Mila AI4Science et al. [Crystal-GFN: sampling crystals with desirable properties and constraints](https://arxiv.org/abs/2310.04925). AI4Mat, NeurIPS 2023 (spotlight).
 * Volokhova, Koziarski et al. [Towards equilibrium molecular conformation generation with GFlowNets](https://arxiv.org/abs/2310.14782). Digital Discovery, NeurIPS 2023.
@@ -1448,6 +1448,92 @@ Research articles supported by this GFlowNet package:
 ]
 
 .qrcode[![{{ name }}](../assets/images/slides/qrcodes/gflownet-repo.png)]
+
+---
+
+count: false
+class: title, middle
+
+## So, what's the difference between GFlowNets and RL?
+### (if there is any)
+
+---
+
+## Entropy-regularised RL
+
+The optimal policy of .h1[classic RL] aims to maximise the expected sum of (discounted) rewards:
+
+$$\pi_{RL}^{\star} = \arg \max_{\pi} \mathbb{E}_{\tau} \left[ \sum_{t=0}^T \gamma^t r(s_{t+1}, s_t) \right]$$
+
+--
+
+.h1[Entropy-regularised RL] introduces the entropy of the policy as a regularisation term to increase the diversity of the trajectories:
+
+$$\pi_{ER-RL}^{\star} = \arg \max_{\pi} \mathbb{E}_{\tau} \left[ \sum_{t=0}^T \gamma^t r(s_{t+1}, s_t) + \alpha \mathcal{H}(\pi(\cdot | s_t)) \right]$$
+
+Entropy-regularised RL is also known as maximum-entropy RL (.h2[MaxEnt RL]) and .h2[soft RL].
+
+.references[
+- Brian Ziebart, Andrew Maas, J. Andrew Bagnell, Anind Dey. [Maximum entropy inverse reinforcement learning](https://cdn.aaai.org/AAAI/2008/AAAI08-227.pdf). AAAI Conference on Artificial Intelligence, 2008.
+- Brian Ziebart, J. Andrew Bagnell, Anind Dey. [Modeling interaction via the principle of maximum causal entropy](https://icml.cc/Conferences/2010/papers/28.pdf). ICML, 2010.
+]
+
+---
+
+## Equivalence between entropy-regularised RL and GFlowNets
+
+Tiapkin et al. (2024) established a connection between entropy-regularised RL and GFlowNets beyond the particular case of tree MDP.
+
+--
+
+The optimal policy $\pi_{ER-RL}^{\star}(s_{t+1}|s_t)$ of entropy-regularised RL is equal to the GFlowNet forward policy $P_F(s_{t+1}|s_t)$ if:
+- The reward discount factor is 1, $\gamma^t = 1, \forall t$
+- The entropy regularisation coefficient is 1, $\alpha = 1$
+- The GFlowNet backward policy $P_B$ is fixed
+- The reward function $r(s_{t+1}, s_t)$ is:
+	- $r(s_{t+1}, s_t) = \log R(x)$ for the terminal states $s \in \mathcal{X}$
+	- $r(s_{t+1}, s_t) = \log P_B(s_t|s_{t+1})$ for the intermediate states $s \notin \mathcal{X}$
+
+.references[
+- Daniil Tiapkin, Nikita Morozov, Alexey Naumov, Dmitry Vetrov. [Generative flow networks as entropy-regularized RL](https://arxiv.org/abs/2310.12934). AISTATS, 2024.
+- Tristan Deleu, Padideh Nouri, Esmeralda Whitammer, Doina Precup, Yoshua Bengio. [Discrete probabilistic inference as control in multi-path environments](https://arxiv.org/abs/2402.10309). UAI, 2024.
+]
+
+---
+
+count: false
+
+## Equivalence between entropy-regularised RL and GFlowNets
+
+Tiapkin et al. (2024) established a connection between entropy-regularised RL and GFlowNets beyond the particular case of tree MDP.
+
+The optimal policy $\pi_{ER-RL}^{\star}(s_{t+1}|s_t)$ of entropy-regularised RL is equal to the GFlowNet forward policy $P_F(s_{t+1}|s_t)$ if:
+- The reward discount factor is 1, $\gamma^t = 1, \forall t$
+- The entropy regularisation coefficient is 1, $\alpha = 1$
+- The GFlowNet backward policy $P_B$ is fixed
+- The reward function $r(s_{t+1}, s_t)$ is:
+	- $r(s_{t+1}, s_t) = \log R(x)$ for the terminal states $s \in \mathcal{X}$
+	- $r(s_{t+1}, s_t) = \log P_B(s_t|s_{t+1})$ for the intermediate states $s \notin \mathcal{X}$
+
+.conclusion[Given a fixed backward policy, the optimal policy of MaxEnt RL with $\alpha = 1$ is identical to the GFlowNet's forward policy if the rewards are adjusted.]
+
+---
+
+count: false
+
+## Equivalence between entropy-regularised RL and GFlowNets
+
+Tiapkin et al. (2024) established a connection between entropy-regularised RL and GFlowNets beyond the particular case of tree MDP.
+
+The optimal policy $\pi_{ER-RL}^{\star}(s_{t+1}|s_t)$ of entropy-regularised RL is equal to the GFlowNet forward policy $P_F(s_{t+1}|s_t)$ if:
+- The reward discount factor is 1, $\gamma^t = 1, \forall t$
+- The entropy regularisation coefficient is 1, $\alpha = 1$
+- The GFlowNet backward policy $P_B$ is fixed
+- The reward function $r(s_{t+1}, s_t)$ is:
+	- $r(s_{t+1}, s_t) = \log R(x)$ for the terminal states $s \in \mathcal{X}$
+	- $r(s_{t+1}, s_t) = \log P_B(s_t|s_{t+1})$ for the intermediate states $s \notin \mathcal{X}$
+
+.conclusion[A clear connection between GFlowNets with learned backward policy and/or continuous or hybrid MDP has not been yet established, to my knowledge.]
 
 ---
 
