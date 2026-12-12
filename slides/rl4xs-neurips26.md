@@ -203,9 +203,6 @@ count: false
 --
 - [Generating synthesizable molecules](#synth)
 
---
-- [Designing crystal structures with physicochemical constraints](#crystalgfn)
-
 ---
 
 count: false
@@ -215,7 +212,6 @@ count: false
 - [.h2[Introduction: Generative and active learning for scientific discoveries]](#mlforscience)
 - [Brief intro to GFlowNets](#gflownets)
 - [Generating synthesizable molecules](#synth)
-- [Designing crystal structures with physicochemical constraints](#crystalgfn)
 - [Conclusions](#conclusions)
 
 ---
@@ -647,7 +643,6 @@ count: false
 - [Introduction: Generative and active learning for scientific discoveries](#mlforscience)
 - [.h2[Brief intro to GFlowNets]](#gflownets)
 - [Generating synthesizable molecules](#synth)
-- [Designing crystal structures with physicochemical constraints](#crystalgfn)
 - [Conclusions](#conclusions)
 
 ---
@@ -1463,7 +1458,6 @@ count: false
 - [Introduction: Generative and active learning for scientific discoveries](#mlforscience)
 - [Brief intro to GFlowNets](#gflownets)
 - [.h2[Generating synthesizable molecules]](#synth)
-- [Designing crystal structures with physicochemical constraints](#crystalgfn)
 - [Conclusions](#conclusions)
 
 ---
@@ -1601,7 +1595,6 @@ count: false
 - [Introduction: Generative and active learning for scientific discoveries](#mlforscience)
 - [Brief intro to GFlowNets](#gflownets)
 - [Generating synthesizable molecules](#synth)
-- [Designing crystal structures with physicochemical constraints](#crystalgfn)
 - [.h2[Conclusions]](#conclusions)
 
 ---
