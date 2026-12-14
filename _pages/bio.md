@@ -8,7 +8,8 @@ permalink: /bio
 
 Alex Hernandez-Garcia is an assistant professor at the Université de Montréal, a core academic member at Mila, IVADO professor and member of Obvia and the Institut Courtois. His research in machine learning is motivated by scientific applications to tackle the climate crisis and other societal challenges. In particular, a current focus of his work is on active and generative machine learning to facilitate scientific discoveries, such as new materials and antibiotics. He also advocates for a critical examination of the impacts of artificial intelligence and its role in society. He is a proponent of open science and is active in initiatives about making science more inclusive, equitable, reproducible, transparent and environmentally conscious.
 
-[(_Lire en français_)](bio-fr)
+- [(_Lire en français_)](bio-fr)
+- [(_Leer en español_)](bio-es)
 
 ## Longer version
 
