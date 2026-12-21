@@ -13,6 +13,7 @@
     - tag: core
     - tag: theory
     - tag: loss
+    - tag: molecules
 
 - title: "Trajectory balance: Improved credit assignment in GFlowNets"
   authors:
@@ -152,12 +153,13 @@
     - Emmanuel Bengio
     - Alex Hernandez-Garcia
     - Jinkyoo Park
-  year: 2024
-  journal: arXiv:2410.04461
+  year: 2025
+  journal: International Conference on Machine Learning (ICML)
   tags:
     - tag: paper
       link: https://arxiv.org/abs/2410.04461
     - tag: methods
+    - tag: molecules
 
 - title: "Multi-Fidelity Active Learning with GFlowNets"
   authors:
@@ -211,6 +213,7 @@
     - tag: paper
       link: https://pubs.rsc.org/en/content/articlepdf/2024/DD/D4DD00023D
     - tag: applications
+    - tag: molecules
 
 - title: "GFlowNets for AI-driven scientific discovery"
   authors:
@@ -245,6 +248,7 @@
       link: https://arxiv.org/abs/2301.12594
     - tag: theory
     - tag: methods
+    - tag: continuous
 
 - title: "Multi-Objective GFlowNets"
   authors:
@@ -287,6 +291,7 @@
     - tag: methods
     - tag: applications
     - tag: activelearning
+    - tag: molecules
 
 - title: "Robust Scheduling with GFlowNets"
   authors:
@@ -516,22 +521,6 @@
     - tag: applications
     - tag: theory
 
-- title: "Improved off-policy reinforcement learning in biological sequence design"
-  authors:
-    - Hyeonah Kim
-    - Minsu Kim
-    - Taeyoung Yun
-    - Sanghyeok Choi
-    - Emmanuel Bengio
-    - Alex Hernandez-Garcia
-    - Jinkyoo Park
-  year: 2024
-  journal: arXiv:2410.04461
-  tags:
-    - tag: paper
-      link: https://arxiv.org/abs/2410.04461
-    - tag: methods
-
 - title: "Multi-Fidelity Active Learning with GFlowNets"
   authors:
     - Alex Hernandez-Garcia
@@ -566,25 +555,6 @@
       link: https://arxiv.org/abs/2310.04925
     - tag: applications
 
-- title: "Towards equilibrium molecular conformation generation with GFlowNets"
-  authors:
-    - Alexandra Volokhova
-    - Michał Koziarski
-    - Alex Hernandez-Garcia
-    - Cheng-Hao Liu
-    - Santiago Miret
-    - Pablo Lemos
-    - Luca Thiede
-    - Zichao Yan
-    - Alán Aspuru-Guzik
-    - Yoshua Bengio
-  year: 2023
-  journal: Digital Discovery, Royal Society of Chemistry
-  tags:
-    - tag: paper
-      link: https://pubs.rsc.org/en/content/articlepdf/2024/DD/D4DD00023D
-    - tag: applications
-
 - title: "GFlowNets for AI-driven scientific discovery"
   authors:
     - Moksh Jain
@@ -599,25 +569,6 @@
     - tag: paper
       link: https://pubs.rsc.org/en/content/articlehtml/2023/dd/d3dd00002h
     - tag: review
-
-- title: "A theory of continuous generative flow networks"
-  authors:
-    - Salem Lahlou
-    - Tristan Deleu
-    - Pablo Lemos
-    - Dinghuai Zhang
-    - Alexandra Volokhova
-    - Alex Hernandez-Garcia
-    - Léna Néhale Ezzine
-    - Yoshua Bengio
-    - Esmeralda Whitammer
-  year: 2023
-  journal: International Conference on Machine Learning (ICML)
-  tags:
-    - tag: paper
-      link: https://arxiv.org/abs/2301.12594
-    - tag: theory
-    - tag: methods
 
 - title: "Multi-Objective GFlowNets"
   authors:
@@ -636,30 +587,6 @@
     - tag: theory
     - tag: methods
     - tag: applications
-
-- title: "Biological sequence design with GFlowNets"
-  authors:
-    - Moksh Jain
-    - Emmanuel Bengio
-    - Alex Hernandez-Garcia
-    - Jarrid Rector-Brooks
-    - Bonaventure F. P. Dossou
-    - Chanakya Ekbote
-    - Jie Fu
-    - Tianyu Zhang
-    - Micheal Kilgour
-    - Dinghuai Zhang
-    - Lena Simine
-    - Payel Das
-    - Yoshua Bengio
-  year: 2023
-  journal: International Conference on Machine Learning (ICML)
-  tags:
-    - tag: paper
-      link: https://arxiv.org/abs/2203.04115
-    - tag: methods
-    - tag: applications
-    - tag: activelearning
 
 - title: "Robust Scheduling with GFlowNets"
   authors:
@@ -1026,7 +953,8 @@
     - tag: paper
       link: https://arxiv.org/abs/2505.03561
     - tag: applications
-    - tag: loss
+    - tag: constraints
+    - tag: molecules
 
 - title: "Towards understanding and improving GFlowNet training"
   authors:
@@ -1106,3 +1034,185 @@
       link: https://arxiv.org/pdf/2405.20971
     - tag: loss
     - tag: methods
+
+- title: "SynFlowNet: design of diverse and novel molecules with synthesis constraints"
+  authors:
+    - Miruna Cretu
+    - Charles Harris
+    - Ilia Igashov
+    - Arne Schneuing
+    - Marwin Segler
+    - Bruno Correia
+    - Julien Roy
+    - Emmanuel Bengio
+    - Pietro Liò
+  year: 2025
+  journal: International Conference on Learning Representations (ICLR)
+  tags:
+    - tag: paper
+      link: https://arxiv.org/abs/2405.01155
+    - tag: applications
+    - tag: constraints
+    - tag: molecules
+
+- title: "Generative flows on synthetic pathway for drug design"
+  authors:
+    - Seonghwan Seo
+    - Minsu Kim
+    - Tony Shen
+    - Martin Ester
+    - Jinkyoo Park
+    - Sungsoo Ahn
+    - Woo Youn Kim
+  year: 2025
+  journal: International Conference on Learning Representations (ICLR)
+  tags:
+    - tag: paper
+      link: https://arxiv.org/abs/2410.04542
+    - tag: applications
+    - tag: constraints
+
+- title: "Expected flow networks in stochastic environments and two-player zero-sum games"
+  authors:
+    - Marco Jiralerspong
+    - Bilun Sun
+    - Danilo Vucetic
+    - Tianyu Zhang
+    - Yoshua Bengio
+    - Gauthier Gidel
+    - Esmeralda S. Whitammer
+  year: 2024
+  journal: International Conference on Learning Representations (ICLR)
+  tags:
+    - tag: paper
+      link: https://arxiv.org/abs/2310.02779
+    - tag: theory
+    - tag: applications
+
+- title: "Genetic-guided GFlowNets for sample efficient molecular optimization"
+  authors:
+    - Hyeonah Kim
+    - Minsu Kim
+    - Sanghyeok Choi
+    - Jinkyoo Park
+  year: 2024
+  journal: Neural Information Processing Systems (NeurIPS)
+  tags:
+    - tag: paper
+      link: https://arxiv.org/abs/2402.05961
+    - tag: methods
+    - tag: applications
+    - tag: molecules
+
+- title: "Stable-GFlowNet: Toward diverse and robust LLM red-teaming via contrastive trajectory balance"
+  authors:
+    - Minchan Kwon
+    - Sunghyun Baek
+    - Minseo Kim
+    - Jaemyung Yu
+    - Dongyoon Han
+    - Junmo Kim
+  year: 2026
+  journal: International Conference on Machine Learning (ICML)
+  tags:
+    - tag: paper
+      link: https://arxiv.org/abs/2605.00553
+    - tag: loss
+    - tag: applications
+    - tag: LLMs
+
+- title: "Improved off-policy training of diffusion samplers"
+  authors:
+    - Marcin Sendera
+    - Minsu Kim
+    - Sarthak Mittal
+    - Pablo Lemos
+    - Luca Scimeca
+    - Jarrid Rector-Brooks
+    - Alexandre Adam
+    - Yoshua Bengio
+    - Esmeralda S. Whitammer
+  year: 2024
+  journal: Neural Information Processing Systems (NeurIPS)
+  tags:
+    - tag: paper
+      link: https://arxiv.org/abs/2402.05098
+    - tag: methods
+    - tag: continuous
+
+- title: "Can knowledge-graph-based retrieval augmented generation really retrieve what you need?"
+  authors:
+    - Junchi Yu
+    - Yujie Liu
+    - Jindong Gu
+    - Philip Torr
+    - Dongzhan Zhou
+  year: 2025
+  journal: Neural Information Processing Systems (NeurIPS)
+  tags:
+    - tag: paper
+      link: https://arxiv.org/abs/2510.16582
+    - tag: applications
+
+- title: "DynGFN: towards bayesian inference of gene regulatory networks with GFlowNets"
+  authors:
+    - Lazar Atanackovic
+    - Alexander Tong
+    - Bo Wang
+    - Leo J. Lee
+    - Yoshua Bengio
+    - Jason Hartford
+  year: 2023
+  journal: Neural Information Processing Systems (NeurIPS)
+  tags:
+    - tag: paper
+      link: https://arxiv.org/abs/2302.04178
+    - tag: applications
+    - tag: gene-regulatory-networks
+
+- title: "Thompson sampling for improved exploration in GFlowNets"
+  authors:
+    - Jarrid Rector-Brooks
+    - Kanika Madan
+    - Moksh Jain
+    - Maksym Korablyov
+    - Cheng-Hao Liu
+    - Sarath Chandar
+    - Nikolay Malkin
+    - Yoshua Bengio
+  year: 2023
+  journal: International Conference on Machine Learning (ICML), Worlshop on Structured Probabilistic Inference and Generative Modeling (SPIGM)
+  tags:
+    - tag: paper
+      link: https://arxiv.org/abs/2306.17693
+    - tag: methods
+
+- title: "Flow of Reasoning: Training LLMs for divergent reasoning with minimal examples"
+  authors:
+    - Fangxu Yu
+    - Lai Jiang
+    - Haoqiang Kang
+    - Shibo Hao
+    - Lianhui Qin
+  year: 2025
+  journal: International Conference on Machine Learning (ICML)
+  tags:
+    - tag: paper
+      link: https://arxiv.org/abs/2406.05673
+    - tag: applications
+    - tag: LLMs
+
+- title: "Causal inference in gene regulatory networks with GFlowNet: Towards scalability in large systems"
+  authors:
+    - Trang Nguyen
+    - Alexander Tong
+    - Kanika Madan
+    - Yoshua Bengio
+    - Dianbo Liu
+  year: 2023
+  journal: arxiv:2310.03579
+  tags:
+    - tag: paper
+      link: https://arxiv.org/abs/2310.03579
+    - tag: applications
+    - tag: gene-regulatory-networks
